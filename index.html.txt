@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Cecília’s Blog</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Libre+Baskerville&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    background: #f8f8f8;
+    font-family: "Libre Baskerville", serif;
+    color: #111;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 20px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 90px;
+    margin: 0;
+    letter-spacing: 4px;
+}
+
+/* HERO */
+.hero {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 40px;
+}
+
+.hero-img {
+    background: #ccc;
+    height: 400px;
+}
+
+.hero-text h2 {
+    font-family: "Playfair Display";
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero-text a {
+    text-decoration: none;
+    color: black;
+}
+
+.hero-text a:hover {
+    text-decoration: underline;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 0 40px;
+}
+
+.card {
+    border-top: 1px solid #000;
+    padding-top: 15px;
+}
+
+.card h3 {
+    font-family: "Playfair Display";
+}
+
+.card a {
+    text-decoration: none;
+    color: black;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* ALL POSTS */
+.all-posts {
+    margin: 60px 40px;
+    border-top: 2px solid black;
+    padding-top: 20px;
+}
+
+.all-posts h3 {
+    font-family: "Playfair Display";
+}
+
+.all-posts a {
+    display: block;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.all-posts a:hover {
+    text-decoration: underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Cecília’s Blog</h1>
+</header>
+
+<!-- DESTAQUE PRINCIPAL -->
+<section class="hero">
+
+    <div class="hero-img"></div>
+
+    <div class="hero-text">
+        <h2><a href="materia1.html">Minha matéria de destaque</a></h2>
+        <p>Um resumo bem elegante e chamativo da sua principal matéria.</p>
+    </div>
+
+</section>
+
+<!-- OUTRAS MATÉRIAS -->
+<section class="grid">
+
+    <div class="card">
+        <h3><a href="materia2.html">Título secundário</a></h3>
+        <p>Resumo curto.</p>
+    </div>
+
+    <div class="card">
+        <h3><a href="materia3.html">Outro artigo</a></h3>
+        <p>Resumo curto.</p>
+    </div>
+
+    <div class="card">
+        <h3><a href="materia4.html">Mais uma matéria</a></h3>
+        <p>Resumo curto.</p>
+    </div>
+
+</section>
+
+<!-- TODAS AS MATÉRIAS -->
+<section class="all-posts">
+    <h3>Todas as matérias</h3>
+
+    <a href="materia1.html">Minha matéria de destaque</a>
+    <a href="materia2.html">Título secundário</a>
+    <a href="materia3.html">Outro artigo</a>
+    <a href="materia4.html">Mais uma matéria</a>
+
+</section>
+
+</body>
+</html>
